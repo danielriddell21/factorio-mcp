@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/gorcon/rcon v1.4.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 )
 
 require (
